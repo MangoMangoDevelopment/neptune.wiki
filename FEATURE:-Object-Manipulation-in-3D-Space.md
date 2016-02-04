@@ -59,4 +59,16 @@ if (is dragging)
 */
 ```
 
-The **`AxisHandle`** class will simply have public functions to toggle/set handle visibility
+The **`AxisHandle`** class will simply have public functions to toggle/set/get handle visibility.
+Each axis will be denoted within an enum for ease of use throughout the code.
+```C#
+public enum
+{
+    XPos,
+    YPos,
+    ZPos,
+    RRot,
+    PRot,
+    YRot,
+}
+```
