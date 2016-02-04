@@ -21,8 +21,8 @@ bool YPosManipulation    // Whether or not the object can be manipulated on the 
 bool ZPosManipulation    // Whether or not the object can be manipulated on the Z axis
 GameObject XYZHandles    // The GameObject that represents the XYZ Handles with which to manipulate this object
 bool RRotManipulation    // Whether or not the object can be manipulated on the R axis
-bool PRotManipulation    // Whether or not the object can be manipulated on the R axis
-bool YRotManipulation    // Whether or not the object can be manipulated on the R axis
+bool PRotManipulation    // Whether or not the object can be manipulated on the P axis
+bool YRotManipulation    // Whether or not the object can be manipulated on the Y axis
 GameObject RPYHandles    // The GameObject that represents the RPY Handles with which to manipulate this object
 ```
 
