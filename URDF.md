@@ -25,6 +25,10 @@ And looks like:
 * Tutorials: http://wiki.ros.org/urdf/Tutorials/
 * Examples: http://wiki.ros.org/urdf/Examples
 
+Reading the following tutorials is recommended:
+* [Building a Visual Robot Model with URDF from Scratch](http://wiki.ros.org/urdf/Tutorials/Building%20a%20Visual%20Robot%20Model%20with%20URDF%20from%20Scratch)
+* [Building a Movable Robot Model with URDF](http://wiki.ros.org/urdf/Tutorials/Building%20a%20Movable%20Robot%20Model%20with%20URDF)
+
 ## URDF File Structure
 
 ### Robot element
@@ -77,6 +81,42 @@ Optional elements:
 
 ## Building a Robot
 ### Visuals
+A link may include an <**visual**> element that must include a <**geometry**> element and optionally, <**origin**> and <**material**> elements.
+
+#### Geometry
+A link's <**geometry**> element specifies the link's shape by including one of the following elements:
+
+* <**box**>, specifying the box's size by each of its three side lengths
+* <**cylinder**>, specifying the cylinder's size by its radius and height
+* <**sphere**>, specifying the sphere's size my its radius
+* <**mesh**>, specifying a filename of a trimesh element, and an optional scale that scales the mesh's axis-aligned-bounding-box
+
+#### Origin
 TODO
+
+#### Material
+TODO
+
+#### Example
+   <visual>
+     <origin xyz="0 0 0" rpy="0 0 0" />
+     <geometry>
+       <box size="1 1 1" />
+     </geometry>
+     <material name="Cyan">
+       <color rgba="0 1.0 1.0 1.0"/>
+     </material>
+   </visual>
+
 ### Moving
-TODO
+#### Types of Joints
+URDF specifies six different types of joints that each allow different types of movement within the six degrees of freedom.
+
+* **fixed**: No movement (and technically not a joint because it can't move)
+* **revolute**: Rotational movement around an axis with a specified limited range
+* **continuous**: Rotational movement along an axis with no upper/lower limits of rotation
+* **prismatic**: Translational movement along an axis
+* **planar**: Translational movement in two dimensions along a plane
+* **floating**: Unconstrained movement in three dimensions
+
+
