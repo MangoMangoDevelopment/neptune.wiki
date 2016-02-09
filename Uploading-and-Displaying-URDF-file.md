@@ -10,7 +10,8 @@ This process will require usage of Unity's EditorUtility class and specifically 
 
 ## Using SaveFilePanel
 
-`// Opens a file selection dialog for a PNG file and saves a selected texture to the file.
+`        
+        // Opens a file selection dialog for a PNG file and saves a selected texture to the file.
 
 	import System.IO;
 
@@ -50,7 +51,8 @@ This process will require usage of Unity's EditorUtility class and specifically 
 
 ## Using OpenFilePanel
 
-`	// Opens a file selection dialog for a PNG file and overwrites any
+`	
+        // Opens a file selection dialog for a PNG file and overwrites any
 	// selected texture with the contents.
 
 	class EditorUtilityOpenFilePanel {
@@ -77,7 +79,8 @@ This process will require usage of Unity's EditorUtility class and specifically 
 
 ## Using WWW object
 
-`// Get the latest webcam shot from outside "Friday's" in Times Square
+`
+        // Get the latest webcam shot from outside "Friday's" in Times Square
 	using UnityEngine;
 	using System.Collections;
 
@@ -91,6 +94,27 @@ This process will require usage of Unity's EditorUtility class and specifically 
 		}
 	}`
 
+`
+        // This is a code snip-it from the [example](http://forum.unity3d.com/threads/2-simple-scripts-to-upload-files-to-a-http-server-and-free-hosting-recommendation.144261/)
+
+        //this way you could enlist outstanding levels just by posting the levels code on a blog or forum, this way its easier to share, without the need of user accounts or install procedures
+        WWWForm form = new WWWForm();
+ 
+        print("form created ");
+       
+        form.AddField("action", "level upload");
+ 
+        form.AddField("file","file");
+ 
+        form.AddBinaryData ( "file", levelData, fileName,"text/xml");
+ 
+        print("binary data added ");
+        //change the url to the url of the php file
+        WWW w = new WWW("http://www.yourdomainname.com/LevelUpload.php",form);
+        print("www created");
+ 
+        yield return w;
+` 
 # References
 * http://docs.unity3d.com/ScriptReference/EditorUtility.OpenFilePanel.html
 * http://docs.unity3d.com/ScriptReference/EditorUtility.SaveFilePanel.html
