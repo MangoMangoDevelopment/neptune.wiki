@@ -92,7 +92,7 @@ This process will require usage of Unity's EditorUtility class and specifically 
 	}`
 
 # References
-http://docs.unity3d.com/ScriptReference/EditorUtility.OpenFilePanel.html
-http://docs.unity3d.com/ScriptReference/EditorUtility.SaveFilePanel.html
-http://forum.unity3d.com/threads/2-simple-scripts-to-upload-files-to-a-http-server-and-free-hosting-recommendation.144261/
-http://docs.unity3d.com/ScriptReference/WWW.html
+* http://docs.unity3d.com/ScriptReference/EditorUtility.OpenFilePanel.html
+* http://docs.unity3d.com/ScriptReference/EditorUtility.SaveFilePanel.html
+* http://forum.unity3d.com/threads/2-simple-scripts-to-upload-files-to-a-http-server-and-free-hosting-recommendation.144261/
+* http://docs.unity3d.com/ScriptReference/WWW.html
