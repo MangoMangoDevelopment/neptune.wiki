@@ -1,6 +1,8 @@
 # Universal Robot Definition Language (URDF)
 
-**URDF** is an XML specification that describes a robot model within a tree structure as a list of links (nodes) and joints (edges).  The URDF specification describes:
+**URDF** is an XML specification that describes a robot model within a tree structure as a list of links (nodes) and joints (edges).  Links are parts included in the robot model and joints connect two links together.
+
+The URDF specification describes:
 
 * Kinematic and dynamic description of the robot
 * Visual representation of the robot
