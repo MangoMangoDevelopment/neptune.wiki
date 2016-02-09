@@ -73,4 +73,10 @@ Optional elements:
 * <**[sensor](http://wiki.ros.org/urdf/XML/sensor)**>
 * <**[transmission](http://wiki.ros.org/urdf/XML/Transmission)**>
 * <**[model_state](http://wiki.ros.org/urdf/XML/model_state)**>
+* <**material**>
 
+## Building a Robot
+### Visuals
+TODO
+### Moving
+TODO
