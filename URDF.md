@@ -92,12 +92,17 @@ A link's <**geometry**> element specifies the link's shape by including one of t
 * <**mesh**>, specifying a filename of a trimesh element, and an optional scale that scales the mesh's axis-aligned-bounding-box
 
 #### Origin
-TODO
+The <**origin**> element of a link specifies the reference frame of its <**visual**> element with respect to the reference frame of the link.  The <**origin**> of a <**visual**> element includes the following attributes:
+
+* **xyz** specifies the x, y, and z offsets in meters
+* **rpy** specifies the fixed axis roll, pitch and yaw angles in radians
+
+A link's origin is defined with respect to the reference frame of the link (as per the joint it's a child of) and by default, a link's origin is _identity_.
 
 #### Material
-TODO
+The <**material**> element specifies the <**color**> or <**texture**> of the <**visual**> element.  A <**material**> element can be defined in the <**visual**> element of a link or the root-level <**robot**> element.  This allows material definitions to be reused by simply referencing its name as an attribute.
 
-#### Example
+#### Example of the visual element
    <visual>
      <origin xyz="0 0 0" rpy="0 0 0" />
      <geometry>
@@ -109,7 +114,7 @@ TODO
    </visual>
 
 ### Moving
-#### Types of Joints
+#### Joints
 URDF specifies six different types of joints that each allow different types of movement within the six degrees of freedom.
 
 * **fixed**: No movement (and technically not a joint because it can't move)
@@ -119,4 +124,19 @@ URDF specifies six different types of joints that each allow different types of 
 * **planar**: Translational movement in two dimensions along a plane
 * **floating**: Unconstrained movement in three dimensions
 
+##### Origin
+The <**origin**> element of a joint specifies the transform from its parent link to its child link, with the joint located at the origin of the child link.  A joint's <**origin**> includes the following attributes:
+
+* **xyz** specifies the x, y, and z offsets in meters
+* **rpy** specifies the fixed axis roll, pitch and yaw angles in radians
+
+#### Links
+##### Collision
+The <**collision**> element can be added to a <**link**> to specify the link's collision properties, including the collision <**geometry**> and optionally the collision <**origin**>.
+##### Inertial
+The <**inertial**> element can be added to a <**link**> to specify the link's inertial properties, including <**mass**>, <**inertia**>, and optionally the inertial <**origin**>.
+
+## See also
+
+* [Understanding the PR2 Robot Description](http://wiki.ros.org/urdf/Tutorials/UnderstandingPR2URDF) - A comprehensive explanation of the PR2's URDF
 
