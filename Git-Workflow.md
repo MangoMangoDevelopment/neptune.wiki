@@ -90,5 +90,5 @@ To make Git quicker to use, you can create aliases for commonly used commands.
 
 For prettier, easier to read logs, consider the following [configuration](https://www.mediawiki.org/wiki/Git/aliases#lg).
 
-    git config --global alias.lg "log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(cyan)<%an>%Creset' --abbrev-commit --date=relative
+    git config --global alias.lg "log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(cyan)<%an>%Creset' --abbrev-commit --date=relative"
     git lg
