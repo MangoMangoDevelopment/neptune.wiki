@@ -24,7 +24,7 @@ Recommended reading:
 
 ## Proposed Architecture
 
-![URDF/Unity Conversion - Package Architecture](https://drive.google.com/file/d/0BzUy97hpovj0eFpodVc2ekp3d0U/view?usp=sharing)
+[[images/URDF Conversion - Package Architecture.png]]
 
 ### Models
 Each type of URDF XML element with have a model class storing its attributes and model objects representing its sub elements.  Additionally, models will also be able to validate that required elements are included.  Following the XML tree structure, model objects will have properties that are references to model objects for XML sub-elements.  For example:
