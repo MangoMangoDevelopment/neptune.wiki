@@ -6,6 +6,10 @@ Set the name and email that will be attached to all of your commits.
     git config --global user.name "John Doe"
     git config --global user.email johndoe@example.com
 
+Configure line endings on git checkout.
+
+    git config --global core.autocrlf true
+
 ## Text editor and merge tools
 Git uses Vim and VimDiff as defaults, but you can configure GUI text editors and merge tools if you prefer.  Ask Google how.
 
