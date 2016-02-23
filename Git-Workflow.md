@@ -8,6 +8,7 @@ Set the name and email that will be attached to all of your commits.
 
 Configure line endings on git checkout.
 
+    # For Windows
     git config --global core.autocrlf true
 
 ## Text editor and merge tools
