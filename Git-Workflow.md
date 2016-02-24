@@ -1,31 +1,39 @@
-
 # Git Set Up
+
 ## Initial configuration
+
 Set the name and email that will be attached to all of your commits.
 
     git config --global user.name "John Doe"
     git config --global user.email johndoe@example.com
 
-Configure line endings on git checkout.
+Configure git behaviour.
 
-    # For Windows
+    # Set default pull behavior to git pull--rebase
+    git config --global pull.rebase true
+
+    # For Windows line endings
     git config --global core.autocrlf true
 
 ## Text editor and merge tools
+
 Git uses Vim and VimDiff as defaults, but you can configure GUI text editors and merge tools if you prefer.  Ask Google how.
 
 ### Recommended merge tools
-* Meld (Windows)
+
+* [Meld](http://meldmerge.org/) (Windows)
 * P4Merge (Mac)
 
 # Using Git
 
 ## Cloning
+
 Check out your repository for the first time.
 
     git clone https://github.com/MangoMangoDevelopment/neptune.git
 
 ## Pulling
+
 Pull the latest changes, using the **--rebase** flag to maintain the integrity of the git log.  (This ensures that any local changes are appended on top of existing check-ins, rather than inserted into the middle of the log.  Without the **--rebase** flag, the default pull behaviour is to _merge_ resulting in the latter effect.)
 
     git checkout master
@@ -33,6 +41,7 @@ Pull the latest changes, using the **--rebase** flag to maintain the integrity o
     git log # Check that you successfully pulled the latest changes
 
 ## Developing
+
 Create a local branch to do your development work in.
 
     git branch MyLocalBranch
