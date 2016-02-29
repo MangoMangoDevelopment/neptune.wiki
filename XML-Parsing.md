@@ -22,6 +22,7 @@ The URDF/Unity Convertion project uses C#.NET **XmlDocument** library for ease o
 
 ## Example Usage
 
+```csharp
     string xml =
         @"<?xml version='1.0'?>
             <robot name='myfirst' >
@@ -46,7 +47,7 @@ The URDF/Unity Convertion project uses C#.NET **XmlDocument** library for ease o
 
         foreach (XmlNode node in linkNode.ChildNodes)
         {
-            if(node.NodeType == XmlNodeType.Element)
+            if (node.NodeType == XmlNodeType.Element)
             {
                 switch (node.Name)
                 {
@@ -58,6 +59,7 @@ The URDF/Unity Convertion project uses C#.NET **XmlDocument** library for ease o
             }
         }
     }
+```
 
 # Code Style Notes
 
