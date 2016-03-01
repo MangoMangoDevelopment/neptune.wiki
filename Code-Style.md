@@ -21,6 +21,7 @@ Choose descriptive names to facilitate self-documenting code.
 
 * Use the Allman indent style, putting the opening `{` brace on a new line.
 * There should be two blank lines between blocks of constant declarations, field declarations, property declarations and methods.
+* There should be one blank link before all `/// <summary>` comment blocks
 * There should be one blank line between method declarations.
 * A blank line can be used to separate constant or field declarations into logic blocks.
 
