@@ -1,7 +1,7 @@
 This document outlines the code style requirements for the [URDF/Unity Converter](https://github.com/MangoMangoDevelopment/neptune/tree/master/src/URDFConverter) subproject.  In general, the project follows the MSDN .NET [Framework Design Guidelines](https://msdn.microsoft.com/en-us/library/ms229042%28v=vs.110%29.aspx).
 
-# Code Style
-## Naming Conventions
+# Code style
+## Naming conventions
 
 Choose descriptive names to facilitate self-documenting code.
 
@@ -17,7 +17,7 @@ Choose descriptive names to facilitate self-documenting code.
 * Acronyms more than two letters are treated as words (i.e. `XmlParser` or `xmlDocument`)
 * Abbreviations are avoided (i.e. `xmlDocument` instead of `xmlDoc`)
 
-## Code Format
+## Code format
 
 * Use the Allman indent style, putting the opening `{` brace on a new line.
 * There should be two blank lines between blocks of constant declarations, field declarations, property declarations and methods.
@@ -54,7 +54,7 @@ The URDF/Unity Converter project uses the C# compiler's XML documentation commen
         /// <summary>
         /// Creates a new instance of Robot with empty lists of Links and Joints.
         /// </summary>
-        /// <param name="name">The name of the robot</param>
+        /// <param name="name">The name of the robot. MUST NOT BE NULL</param>
         public Robot(string name)
         {
             // If this was a method with a return value, the method comment would also include 
@@ -63,11 +63,39 @@ The URDF/Unity Converter project uses the C# compiler's XML documentation commen
     }
 ```
 
+### Class comments
+
+Expected:
+* `<summary>Description of the purpose of the class.</summary>`
+
+Encouraged:
+* `<remarks>More details about the class that are helpful to know.</remarks>`
+* `<seealso cref="RelatedClass"/>`
+* `<seealso cref="http://link.to.web/page/ofRelevance"/>`
+
+### Method comments
+
+Expected:
+* `<summary>Description of the purpose of the function.</summary>`
+* `<param name="parameterName">Description for each parameter</parameter>`
+* `<param name="anotherParameter">Description, plus the following statement for enforced constraints. MUST [NOT] BE [CONSTRAINT]</parameter>`
+* `<returns>Description of what is returned, if applicable</returns>`
+
+### Field, constant and property comments
+
+Expected:
+* `<summary>Description of the purpose of the field/constant/property.</summary>`
+* `<value>Required.</value>` if applicable for fields/properties that must not be null
+
+Encouraged:
+* `<value>Optional.</value>` if other fields are marked as `Required`
+* `<value>[Required/Optional.] Plus more info about what the value may be if not readily apparent by type</value>`
+
 ## Testing
 
 Committed code should be complete with unit tests for all public methods covering both expected and exception cases.  The URDF/Unity Converter solution includes a project for unit tests, duplicating the main project's structure and containing test classes with the same name as the classes they're testing with "Test" appended.
 
-## MSDN Resources
+## MSDN resources
 
 * [Framework Design Guidelines](https://msdn.microsoft.com/en-us/library/ms229042%28v=vs.110%29.aspx)
 * [Naming Guidelines](https://msdn.microsoft.com/en-us/library/ms229002%28v=vs.110%29.aspx)
