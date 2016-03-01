@@ -29,6 +29,7 @@ Choose descriptive names to facilitate self-documenting code.
 * Accessing fields should always be prefixed by `this.`
 * Use keywords instead of structures for primitive types.  For example, use `int`, `double`, or `string` instead of `Int32`, `Double`, `String` etc.
 * Constants should be declared as `static readonly` with the exception of constants intended to be used in switch statements which need to be declared as `const`.
+* Methods in static classes should be explicitly declared as `static`.
 
 ## Comments
 
