@@ -91,6 +91,7 @@ Expected:
 
 Encouraged:
 * `<value>Optional.</value>` if other fields are marked as `Required`
+* `<value>[Required/Optional.] Plus more info about the default value</value>`
 * `<value>[Required/Optional.] Plus more info about what the value may be if not readily apparent by type</value>`
 
 ## Testing
