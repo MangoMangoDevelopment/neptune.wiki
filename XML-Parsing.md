@@ -52,7 +52,7 @@ The URDF/Unity Convertion project uses C#.NET **XmlDocument** library for ease o
                 switch (node.Name)
                 {
                     case "visual":
-                        XmlElement geometryNode = (XmlElement)node.SelectSingleNode["geometry"];
+                        XmlElement geometryNode = (XmlElement)node.SelectSingleNode("geometry");
                         // ...
                         break;
                 }
