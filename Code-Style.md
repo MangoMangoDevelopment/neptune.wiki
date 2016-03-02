@@ -32,6 +32,7 @@ Choose descriptive names to facilitate self-documenting code.
 * Constants should be declared as `static readonly` with the exception of constants intended to be used in switch statements which need to be declared as `const`.
 * Methods in static classes should be explicitly declared as `static`.
 * Magic numbers should be declared as fields or constants that are re-used (with the possible exception of values used only once).
+* Instead of using `""` to reference an empty string, `String.Empty` should be used.
 
 ## Comments
 
