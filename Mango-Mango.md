@@ -18,7 +18,7 @@ Mango Mango's Project Day is scheduled for April 21, 2016.
 * [LinkedIn](https://ca.linkedin.com/in/daniel-forero-23207284)
 
 Dan is truly passionate about programming. He taught himself Visual Basic 6.0 when he was 9 years old and has since learned C++, Java, C#, Python, Objective-C, and many more. He loves to make (and play) games on his free time.
-Dan did his Co-op at [Electronic Arts](www.ea.com), dividing his time into two eight-month terms. He did his first 8 months at EA Mobile in Kitchener, ON working on "The Simpson's: Tapped Out". He then moved to Burnaby, BC to work on FIFA 16 at EA Canada for his remaining 8 months.  Dan has accepted a full-time offer to return to EA's Burnaby office upon graduating from SET.
+Dan did his Co-op at [Electronic Arts](www.ea.com), dividing his time into two eight-month terms. He did his first 8 months at EA Mobile in Kitchener, ON working on "The Simpson's: Tapped Out". He then moved to Burnaby, BC to work on FIFA 16 at EA Canada for his remaining 8 months.  Dan has accepted a full-time offer to return to EA's Burnaby studio upon graduating from SET.
 
 ## Brian Tran
 
