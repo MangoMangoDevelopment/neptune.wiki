@@ -1,6 +1,6 @@
 # Mango Mango Development
 
-Mango Mango is the capstone project team of Conestoga College students Dan Forero, Brian Tran and Amber Wareham. Dan, Brian and Amber are in their last year of [Software Engineering Technology (SET)](http://www.conestogac.on.ca/fulltime/1132C.jsp) at Conestoga College and completed sixteen months of Co-op prior to their final year.
+Mango Mango is the capstone project team of Conestoga College students Daniel Forero, Brian Tran and Amber Wareham. Dan, Brian and Amber are in their last year of [Software Engineering Technology (SET)](http://www.conestogac.on.ca/fulltime/1132C.jsp) at Conestoga College and completed sixteen months of Co-op prior to their final year.
 
 ## About SET Capstone Projects
 
@@ -8,16 +8,17 @@ The capstone project is a final-year requirement that provides an opportunity fo
 
 The capstone project spans the final year of study, with the fall term focused on project planning and supporting documentation, and the winter term focused on implementation.  At the end of the academic year, students deliver their capstone on Project Day where they present to faculty and industry members who evaluate each project.
 
-Mango Mango's Project Day is scheduled for April 22, 2016.
+Mango Mango's Project Day is scheduled for April 21, 2016.
 
 # Meet the Team
 
-## Dan Forero
+## Daniel Forero
 
 * [GitHub](https://github.com/dforero)
 * [LinkedIn](https://ca.linkedin.com/in/daniel-forero-23207284)
 
-Dan did his Co-op at [EA Games](www.ea.com), dividing his time into eight-month terms at the Kitchener, ON and Vancounver, BC offices.  At EA Games' Kitchener office, Dan contributed to the Simpson mobile game and in Vancouver, Dan worked on FIFA 2015 prior to it's release.  Dan has accepted a full-time offer to return to EA Game's Vancouver office upon graduating from SET.
+Dan is truly passionate about programming. He taught himself Visual Basic 6.0 when he was 9 years old and has since learned C++, Java, C#, Python, Objective-C, and many more. He loves to make (and play) games on his free time.
+Dan did his Co-op at [Electronic Arts](www.ea.com), dividing his time into two eight-month terms. He did his first 8 months at EA Mobile in Kitchener, ON working on "The Simpson's: Tapped Out". He then moved to Burnaby, BC to work on FIFA 16 at EA Canada for his remaining 8 months.  Dan has accepted a full-time offer to return to EA's Burnaby office upon graduating from SET.
 
 ## Brian Tran
 
