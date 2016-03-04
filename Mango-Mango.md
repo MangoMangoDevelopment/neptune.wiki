@@ -18,6 +18,7 @@ Mango Mango's Project Day is scheduled for April 21, 2016.
 * [LinkedIn](https://ca.linkedin.com/in/daniel-forero-23207284)
 
 Dan is truly passionate about programming. He taught himself Visual Basic 6.0 when he was 9 years old and has since learned C++, Java, C#, Python, Objective-C, and many more. He loves to make (and play) games on his free time.
+
 Dan did his Co-op at [Electronic Arts](www.ea.com), dividing his time into two eight-month terms. He did his first 8 months at EA Mobile in Kitchener, ON working on "The Simpson's: Tapped Out". He then moved to Burnaby, BC to work on FIFA 16 at EA Canada for his remaining 8 months.  Dan has accepted a full-time offer to return to EA's Burnaby studio upon graduating from SET.
 
 ## Brian Tran
@@ -25,11 +26,13 @@ Dan did his Co-op at [Electronic Arts](www.ea.com), dividing his time into two e
 * [GitHub](https://github.com/ubtra)
 * [LinkedIn](https://ca.linkedin.com/in/brian-tran-16874561)
 
-Brian completed his sixteen months of Co-op at [Schooley Mitchell](www.schooleymitchell.com) based on Stratford, ON.  As their lead developer, Brian was responsible for maintaining their customer web portal.  Brian continued to work for Schooley Mitchell part-time throughout his final year of SET and will return full-time upon graduating.
+Brian completed his sixteen months of Co-op at [Schooley Mitchell](www.schooleymitchell.com) based on Stratford, ON.  As their lead developer, Brian was responsible for maintaining Schooley Mitchell's Content Management System (CMS) and Customer Relationship Management (CRM) system.  Brian continued to work for Schooley Mitchell part-time throughout his final year of SET and will return full-time upon graduating.
 
 ## Amber Wareham
 
 * [GitHub](https://github.com/a-ware)
 * [LinkedIn](https://ca.linkedin.com/in/amberwareham)
+
+Amber's known she's wanted to be a software engineer since she was in Grade 5 and, for the first time, put some thought into the question, "What do you want to be when you grow up?"  Her first exposure to programming was flipping through a kids book on BASIC that was published before she was born.  Her second exposure was a few months later arriving at her Grade 10 Information Technology class with that day's handout on the educational Turing programming language waiting at her computer.  She recognized the logic, picked up the syntax and coded her first program (a guess the number game) before class started.
 
 Amber's Co-op was at [Amazon](www.amazon.com) where she completed her first twelve months at Amazon's subsidiary [Audible](www.audible.com) in Newark, NJ and her last term at Amazon's Toronto, ON development office.  As an intern on Audible's Android team, Amber developed Google Cast (Chromecast) support for their Android app and a prototypical Android TV app.  At Amazon's Toronto office, Amber was on the Customer Service Technology team.  Amber plans to return to Audible at their Cambridge, MA office at the end of the school year.
