@@ -8,7 +8,7 @@ The capstone project is a final-year requirement that provides an opportunity fo
 
 The capstone project spans the final year of study, with the fall term focused on project planning and supporting documentation, and the winter term focused on implementation.  At the end of the academic year, students deliver their capstone on Project Day where they present to faculty and industry members who evaluate each project.
 
-Mango Mango's Project Day is scheduled for April 21, 2016.
+SET Project Day is scheduled for April 21, 2016.
 
 # Meet the Team
 
