@@ -14,6 +14,10 @@ Project Neptune enhances the customer experience of Clearpath's customers, allow
 
 Neptune is a web application that enables users to customize a Clearpath robot configuration by adding sensors and components via a drag and drop interface.  As sensors are added, the app will update the displayed power usage, labour time and cost for the configuration.  Upon configuration, the configuration is generated as Unified Robot Description Format (URDF) that can be used to build or simulate the robot.
 
+### Main Use Case
+
+[[images/Main UC.png]]
+
 ## Project Scope
 
 The Neptune project includes three subprojects:
