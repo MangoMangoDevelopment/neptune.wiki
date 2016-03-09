@@ -34,7 +34,7 @@ Check out your repository for the first time.
 
 ## Pulling
 
-Pull the latest changes, using the **--rebase** flag to maintain the integrity of the git log.  (This ensures that any local changes are appended on top of existing check-ins, rather than inserted into the middle of the log.  Without the **--rebase** flag, the default pull behaviour is to _merge_ resulting in the latter effect.)
+Pull the latest changes, using the **--rebase** flag to maintain the integrity of the git log.  (This ensures that any local changes are appended on top of existing check-ins, rather than inserted into the middle of the log.  Without the **--rebase** flag, the default pull behaviour is to _merge_ resulting in the latter effect.  If you add `git config --global pull.rebase true` to your Git config, you don't have to explicitly use the `--rebase` flag.)
 
     git checkout master
     git pull --rebase
