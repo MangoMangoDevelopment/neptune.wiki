@@ -24,6 +24,18 @@ Git uses Vim and VimDiff as defaults, but you can configure GUI text editors and
 * [Meld](http://meldmerge.org/) (Windows)
 * P4Merge (Mac)
 
+#### Meld merge tool set up
+
+Add to your `.gitconfig` file:
+
+    [merge]
+        tool = meld
+    [mergetool "meld"]
+        prompt = false # Optional
+        keepTemporaries = false # Optional
+        path = C:/Program Files (x86)/Meld/meld/meld.exe
+        cmd = '\"/c/Program Files (x86)/Meld/meld/meld.exe\" $PWD/$LOCAL $PWD/$BASE $PWD/$REMOTE --output=$PWD/$MERGED'
+
 # Using Git
 
 ## Cloning
