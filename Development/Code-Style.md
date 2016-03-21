@@ -7,6 +7,7 @@ Choose descriptive names to facilitate self-documenting code.
 
 * Namespaces are PascalCase
 * Class and interface names are PascalCase
+* Interfaces are not prefixed with `I` but their implementations are suffixed with `Impl`
 * Enum names and values are PascalCase
 * Private field names are camelCase
 * Public field names are PascalCase
@@ -33,6 +34,8 @@ Choose descriptive names to facilitate self-documenting code.
 * Methods in static classes should be explicitly declared as `static`.
 * Magic numbers should be declared as fields or constants that are re-used (with the possible exception of values used only once).
 * Instead of using `""` to reference an empty string, `String.Empty` should be used.
+* Interfaces are not prefixed with `I`, but their implementations include the `Impl` suffix.
+* Interfaces are implemented explicitly by including `InterfaceName.` as a prefix to method implementation names.
 
 ## Comments
 
