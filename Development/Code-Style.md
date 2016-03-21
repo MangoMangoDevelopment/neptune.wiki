@@ -35,7 +35,7 @@ Choose descriptive names to facilitate self-documenting code.
 * Magic numbers should be declared as fields or constants that are re-used (with the possible exception of values used only once).
 * Instead of using `""` to reference an empty string, `String.Empty` should be used.
 * Interfaces are not prefixed with `I`, but their implementations include the `Impl` suffix.
-* Interfaces are implemented explicitly by including `InterfaceName.` as a prefix to method implementation names.
+* Interfaces are implemented explicitly by including `InterfaceName.` as a prefix to method implementation names, with exception to typed interfaces.
 
 ## Comments
 
