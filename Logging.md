@@ -27,7 +27,7 @@ Make sure you have NLog.dll and NLog.config within the Assets/Plugins folder.
 
 Ensure the Unity Project is configured to use the full .Net Framework by:
 * Edit > Project Settings > Player
-* In the Inspector tab under Optimization set Spi Compatibility level to .NET 2.0
+* In the Inspector tab under Optimization set Api Compatibility level to .NET 2.0
 
 Having this setup you can now use NLog as expected in Unity.
 
