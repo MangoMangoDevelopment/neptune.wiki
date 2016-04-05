@@ -22,10 +22,9 @@ Alternatively, follow [this walkthrough](http://www.codeproject.com/Tips/1052902
 After installing, NLog should appear under the project's References in the VS Solution Explorer and in the `packages` directory in the solution's file structure.
 
 ## NLog in Unity
+Using NLog in Unity requires NLog.dll and NLog.config within the Assets/Plugins folder, and use of the full .NET Framework. Unity's projects are configure to use a subset of the .NET Framework by default. 
 
-Make sure you have NLog.dll and NLog.config within the Assets/Plugins folder.
-
-Ensure the Unity Project is configured to use the full .Net Framework by:
+To adjust these settings:
 * Edit > Project Settings > Player
 * In the Inspector tab under Optimization set Api Compatibility level to .NET 2.0
 
