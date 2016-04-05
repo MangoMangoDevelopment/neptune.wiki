@@ -21,6 +21,16 @@ Alternatively, follow [this walkthrough](http://www.codeproject.com/Tips/1052902
 
 After installing, NLog should appear under the project's References in the VS Solution Explorer and in the `packages` directory in the solution's file structure.
 
+## NLog in Unity
+
+Make sure you have NLog.dll and NLog.config within the Assets/Plugins folder.
+
+Ensure the Unity Project is configured to use the full .Net Framework by:
+* Edit > Project Settings > Player
+* In the Inspector tab under Optimization set Spi Compatibility level to .NET 2.0
+
+Having this setup you can now use NLog as expected in Unity.
+
 ## Configuration
 
 Resources:
