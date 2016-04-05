@@ -19,26 +19,26 @@ Adding new languages is a breeze with the SmartLocalization plugin.
 
 * Open the SmartLocalization window by selecting Window -> Smart Localization
 
-[[images/Localization1.png]]
+[[images/Localization1.PNG]]
 
 * Find the language you want to add and click "Create"
 
-[[images/Localization2.png]]
+[[images/Localization2.PNG]]
 
 * Notice the language has been added on the bottom pane. Click "Translate".
 
-[[images/Localization3.png]]
+[[images/Localization3.PNG]]
 
 * This will open a new window with all of the strings from the root language.
 
-[[images/Localization4.png]]
+[[images/Localization4.PNG]]
 
 * Go down the list and add the string values for each key in that language (or click "Copy Root" if it's the same as the root language version)
 
-[[images/Localization5.png]]
+[[images/Localization5.PNG]]
 
 * Click "Save/Rebuild"
 
 And you're done! Neptune checks the available languages on startup and populates the Languages menu dynamically, so there's nothing left to do!
 
-[[images/Localization6.png]]
+[[images/Localization6.PNG]]
