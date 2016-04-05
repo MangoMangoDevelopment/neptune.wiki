@@ -11,7 +11,9 @@ Any UI asset that is added to the project moving forward should use the SmartLoc
 ## Programming
 
 Any code that is written regarding UI strings moving forward should use the SmartLocalization plugin by referencing localized strings as follows:
-`SmartLocalization.LanguageManager.Instance.GetTextValue("STRING_KEY_HERE");`
+```C#
+SmartLocalization.LanguageManager.Instance.GetTextValue("STRING_KEY_HERE");
+```
 
 ## Maintenance
 
