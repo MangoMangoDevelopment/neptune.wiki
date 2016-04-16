@@ -1,6 +1,6 @@
 This wiki will outline the methods used to displaying the URDF file for the DB maintenance user.
 # Overview
-This will describe the process required for creating and displaying a Unity GameObject from a ROS URDF. Currently you're required to add meshes and URDF through the Unity editor. Our system will be able to detect when you're importing a URDF and create a Unity GameObject to represent the robot/sensor. 
+This will describe the process required for creating and displaying a Unity GameObject from a ROS URDF file. Currently you're required to add meshes and URDF files through the Unity editor. Our system will be able to detect when you're importing a URDF and create a corresponding Unity GameObject to represent the robot/sensor. 
 
 # Importing Process
 This process will require to extend one of Unity's classes AssetPostprocessor. Allowing us to leverage Unity's powerful importing system to automate the process of adding new sensors and robots into project Neptune. The automation of the importing process will include: creating a Unity prefab in the proper location for run-time object creation, generating a Unity GameObject from a URDF, and adding the sensor/robot into the database.
