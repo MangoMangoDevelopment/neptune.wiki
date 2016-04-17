@@ -1,0 +1,31 @@
+This wiki will outline the usage of the Database Utility.
+
+# Overview
+The database utility is designed to function within the Unity editor application. This is because the utility heavily relies on the Unity editor to automate the process of adding new sensors/robots and generating usable models. Using the Database Utility simply means opening the utility in Unity's editor, selecting the appropriate scene if it's not already (sometimes it's not) and run utility by clicking the play button. Details of the features will be listed below. 
+
+# Unity Editor
+The Unity editor supports importing assets to be used through out project Neptune. Importing assets is simply dragging in folders or files into the editor's project window. Unity's editor will automatically convert the files into usable assets and when a URDF file is detected it will add it to database of known objects. Sensors or robots without a URDF file will still have imported assets available but then must been added to the database manually.
+
+[[image-url]]
+
+# Database Utility
+## Selecting the Database Utility
+Ensure that the database utility scene is selected in the Unity editor.
+
+To do this navigate to the project window under Assets > Scenes > DbMaintenance
+
+[[image-url]]
+
+Run the application by hitting the play button (or Ctrl + P). This will load up the current database with available sensors listed on the left hand side. Each item in the list contains information about the item that is populated into the form upon selection. If there's an associated model to item it will be displayed in the blue box. 
+
+[[image-url]]
+
+## Deleting Items
+Find the item within the list, select the item and hit the delete button. The delete button will only appear if it's an item that has been saved into the database.
+
+## Item Searching
+The search function will do a search of the word within the item's name. If it's within the name it will appear. For readability all non-matching names will be hidden and categories with no item in it will be hidden.
+
+# References
+* http://docs.unity3d.com/ScriptReference/AssetPostprocessor.html
+* http://docs.unity3d.com/ScriptReference/Resources.Load.html
