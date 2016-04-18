@@ -108,7 +108,7 @@ The Neptune Client provides a drag & drop interface that allows the user to sele
 **Exception Cases:**
 
 0. User positions sensor off of the base robot
-<br/>a.
+<br/>a. The exported URDF file includes the sensor as a link with a notably large offset
 
 #### Use Case: Creating a custom sensor payload
 
