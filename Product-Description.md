@@ -16,7 +16,6 @@ Project Neptune consists of three sub-projects:
 * Database Utility: A tool for maintaining the database of available robots and sensor
 * URDF To Unity: A class library that converts URDF files to Unity game objects
 
-
 ### 2.1.1 System Interfaces
 
 Project Neptune will be hosted on an Amazon Web Services (AWS) server.  The Neptune Client and database utility are built using the Unity game engine.
@@ -69,8 +68,105 @@ Project Neptune consists of three sub-projects:
 * URDF To Unity: A class library that converts URDF files to Unity game objects
 
 ### 2.2.1 Neptune Client
+
+The Neptune Client provides a drag & drop interface that allows the user to select a base robot model, add robotic sensors to the base robot, position sensors' positions and orientations via dragging and dropping their `XYZ` and `RPY` handles, create bridges by dragging a sensor sufficiently upward, create custom payloads to represent sensors not in the database, and output the custom configuration as a URDF file.
+
+#### Use Case Diagram
+
+[[images/Main UC.png]]
+
+#### Use Case: Configuring a robot
+
+**Main Flow:**
+
+0. User selects a base robot
+0. The selected base robot is rendered in the workspace
+0. User chooses a sensor and drags it to the base robot in the workspace
+0. User moves the sensor to position and rotate it to where they want it
+<br/>a. User can add another sensor
+<br/>b. User can submit their configuration to generate a URDF file
+
+**Exception Cases:**
+
+0. User selects a sensor missing a Unity game object to render
+<br/>a. Render a primitive cube to represent the sensor
+
+#### Use Case: Manipulating a sensor on the base robot
+
+**Main Flow:**
+
+0. User selects a sensor on the base robot
+<br/>a. User selects a sensor within the workspace
+<br/>b. User selects a sensor in the current configuration panel
+0. User repositions the sensor by dragging its `X`, `Y`, `Z` positioning handles
+<br/>a. User creates a bridge by dragging the the sensor up by it's `Z` positioning handle
+0. User reorients the sensor by dragging its `R`, `P`, `Y` rotating handles
+<br/>a. User can delete a sensor from their configuration
+<br/>b. User can add another sensor
+<br/>c. User can submit their configuration to generate a URDF file
+
+**Exception Cases:**
+
+0. User positions sensor off of the base robot
+<br/>a.
+
+#### Use Case: Creating a custom sensor payload
+
+0. User selects option to create custom sensor
+0. User specifies its name, colour, dimensions
+0. User selects the created sensor from the sensor list and drags it onto the robot in the workspace
+0. User manipulates the custom sensor's position and orientation the same way as a predefined sensor
+
+**Exception Cases:**
+
+0. User tries to create a custom sensor with missing dimensions
+<br/>a. Missing dimensions are highlighted in red
+<br/>b. User cannot proceed to create custom sensor until all dimensions are provided
+
 ### 2.2.2 Database Utility
+
+The database utility provides a GUI that allows users to view, add and edit sensors in the database, including the sesnors' name, details and visual rendering from URDF or mesh.
+
+[[images/UC - DB.jpeg]]
+
+#### Use Case: Adding a new sensor to the database
+
+0. User launches the DB utility application
+0. User selects "Create new sensor" option
+0. User specifies its name, type, URDF or mesh definition file
+0. User selects "Create"
+<br/>a. User selects newly created sensor from sensor list to verify details entered correctly and view the sensor rendering
+
+**Exception Cases:**
+
+0. If the database cannot be connected to:
+<br/>a. The database utility will not launch
+0. If a a URDF file cannot be read:
+<br/>a. A generic primitive object is rendered for the sensor
+
 ### 2.2.3 URDF to Unity Class Library
+
+The URDF to Unity class library provides an interface to read URDF or Xacro files and store a robot's definition as a model object that can be used to render the robot or sensor in Unity, as well as add new sensors to the model and generate the model's up-to-date URDF file.
+
+[[images/UC - URDF.jpeg]]
+
+#### Use Case: Converting URDF to a model object
+
+0. User imports the UrdfToUnity class library
+0. User calls FileManager#GetRobotFromFile(), providing the filepath to the URDF or Xacro file
+0. User gets the returned `Robot` model object representing the URDF file
+<br/>a. User can use `Robot` to create Unity game object via DB utility
+<br/>b. User can add additional sensors to the `Robot`
+<br/>c. User can generate a URDF file for the `Robot`
+
+**Exception Cases:**
+
+0. If the URDF is malformed:
+<br/>a. Default values are used for parsed optional properties
+<br/>b. `null` is returned instead of a Robot object if required property cannot be parsed
+<br/>c. Warning messages are logged
+0. If a a URDF file cannot be read:
+<br/>a. An error message is logged
 
 ## 2.3 User Characteristics
 
