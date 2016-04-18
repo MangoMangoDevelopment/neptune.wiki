@@ -127,7 +127,7 @@ The Neptune Client provides a drag & drop interface that allows the user to sele
 
 The database utility provides a GUI that allows users to view, add and edit sensors in the database, including the sesnors' name, details and visual rendering from URDF or mesh.
 
-[[images/UC - DB.jpeg]]
+[[images/UC_DB.jpg]]
 
 #### Use Case: Adding a new sensor to the database
 
@@ -148,7 +148,7 @@ The database utility provides a GUI that allows users to view, add and edit sens
 
 The URDF to Unity class library provides an interface to read URDF or Xacro files and store a robot's definition as a model object that can be used to render the robot or sensor in Unity, as well as add new sensors to the model and generate the model's up-to-date URDF file.
 
-[[images/UC - URDF.jpeg]]
+[[images/UC_URDF.jpg]]
 
 #### Use Case: Converting URDF to a model object
 
