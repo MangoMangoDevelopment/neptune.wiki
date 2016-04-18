@@ -1,7 +1,7 @@
 ## Required Software
 
 * Visual Studio 2015
-* [Unity 5.3.4](https://unity3d.com/unity/whats-new/unity-5.3.4)
+* [Unity 5.3.2](https://unity3d.com/unity/whats-new/unity-5.3.2)
 * [Python 2.7.11](https://www.python.org/downloads/release/python-2711/)
 
 ## Git Setup
