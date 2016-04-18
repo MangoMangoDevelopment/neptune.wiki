@@ -65,9 +65,12 @@ The owner of Project Neptune must provide URDF files to the database utility tha
 Project Neptune consists of three sub-projects:
 
 * Neptune Client: A stand-alone web app that can also be embedded in Clearpath's web pages
-* Database Utiliy: A tool for maintaining the database of available robots and sensor
+* Database Utility: A tool for maintaining the database of available robots and sensor
 * URDF To Unity: A class library that converts URDF files to Unity game objects
 
+### 2.2.1 Neptune Client
+### 2.2.2 Database Utility
+### 2.2.3 URDF to Unity Class Library
 
 ## 2.3 User Characteristics
 
