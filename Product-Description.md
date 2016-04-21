@@ -188,6 +188,8 @@ At this time, the database utility will not include file drag & drop or file upl
 
 A usage tutorial and help information for the Neptune Client will be delayed until a later version when UI mock-ups are provided.
 
+Parsing URDF files containing Xacro will not be implemented due to the complexity of Xacro and because there already exists a functional tool in ROS to convert Xacro files to pure URDF files.
+
 ## 2.7 Software System Attributes
 
 Project Neptune must include documentation for usage of its sub-projects.
